@@ -208,3 +208,15 @@ If you're building documentation systems or working on developer tooling, this i
 ---
 
 *Good documentation is what's left when the linter has nothing left to complain about.*
+
+---
+
+## Part of the Tech Writing Workflows Portfolio
+
+This project is one of five in the [Tech Writing Workflows portfolio](https://github.com/rajwa/tech-writing-workflows) — a collection of documentation systems, workflow-first thinking, and executable evidence.
+
+- [Portfolio README](https://github.com/rajwa/tech-writing-workflows)
+- [docs-workflow-blueprint](https://github.com/rajwa/docs-workflow-blueprint) — Before/after workflow diagrams
+- [docs-cycle-time-metrics](https://github.com/rajwa/docs-cycle-time-metrics) — PR cycle time analysis and simulation
+- [release-notes-automator](https://github.com/rajwa/release-notes-automator) — Automated release notes from merged PRs
+- [docs-prioritization-engine](https://github.com/rajwa/docs-prioritization-engine) — Support-ticket-driven documentation prioritization
