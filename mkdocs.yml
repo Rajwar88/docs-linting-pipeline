@@ -1,0 +1,7 @@
+site_name: Docs Linting Pipeline Demo
+nav:
+  - Home: index.md
+  - API Reference: api.md
+  - Deployment Guide: deployment.md
+  - Troubleshooting: troubleshooting.md
+theme: mkdocs-minima
